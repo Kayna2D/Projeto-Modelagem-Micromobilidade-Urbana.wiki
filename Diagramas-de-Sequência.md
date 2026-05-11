@@ -1,10 +1,20 @@
 
+
+## UC_07 - Gerar relatório
+<img width="398" height="405" alt="uc_07_diagrama_seq_projeto2 drawio" src="https://github.com/user-attachments/assets/23ba3bde-6581-4e2c-b92f-2febafeee155" />
+
+
 ## UC_08 - Gerenciar veículos
 <img width="571" height="414" alt="uc_08_diagrama_seq_projeto2 drawio" src="https://github.com/user-attachments/assets/e9afb851-fb04-4784-b593-bb9828e9c952" />
 
 
-## UC_07 - Gerar relatório
-<img width="398" height="405" alt="uc_07_diagrama_seq_projeto2 drawio" src="https://github.com/user-attachments/assets/23ba3bde-6581-4e2c-b92f-2febafeee155" />
+## UC_09 - Gerenciar zona de estacionamento
+<img width="398" height="334" alt="uc09_diagrama_seq_projeto2 drawio (1)" src="https://github.com/user-attachments/assets/48ef7363-6dbc-4946-88c2-89aff0f4442e" />
+
+
+
+## UC_10 - Monitorar frota
+<img width="718" height="472" alt="uc10_diagrama_seq_projeto2 drawio" src="https://github.com/user-attachments/assets/b85d0cc3-e6f6-4e7f-9774-cf1995cefbb9" />
 
 
 ## UC_12 - Receber pedido de retirada
