@@ -25,3 +25,7 @@
 ## Usuário
 <img width="701" height="576" alt="usuario drawio" src="https://github.com/user-attachments/assets/ac1b0a0a-d21d-42ec-81eb-9d45cc3b9b8a" />
 
+
+## registroGPS
+<img width="911" height="480" alt="diagrama_de_estado_gps_projeto2 drawio" src="https://github.com/user-attachments/assets/86c28ce3-3661-4a5c-af92-45d4aed445b5" />
+
