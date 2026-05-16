@@ -29,3 +29,6 @@
 ## registroGPS
 <img width="911" height="480" alt="diagrama_de_estado_gps_projeto2 drawio" src="https://github.com/user-attachments/assets/86c28ce3-3661-4a5c-af92-45d4aed445b5" />
 
+
+## VinculoAcademico
+<img width="911" height="315" alt="diagrama_de_estado_vinculoAcademico_projeto2 drawio" src="https://github.com/user-attachments/assets/101ab6a4-bee8-42f4-bc0b-2f75a7a2e735" />
