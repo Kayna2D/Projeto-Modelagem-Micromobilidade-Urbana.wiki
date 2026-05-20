@@ -32,3 +32,11 @@
 
 ## VinculoAcademico
 <img width="911" height="315" alt="diagrama_de_estado_vinculoAcademico_projeto2 drawio" src="https://github.com/user-attachments/assets/101ab6a4-bee8-42f4-bc0b-2f75a7a2e735" />
+
+
+## Municipio
+<img width="1061" height="367" alt="diagrama_de_estado_municipio drawio" src="https://github.com/user-attachments/assets/64c14abd-1ad9-45d4-95ce-554d3045889b" />
+
+
+## Zona
+<img width="1161" height="320" alt="diagrama_estados_zona drawio" src="https://github.com/user-attachments/assets/e6eca63e-6f78-43f0-b27e-aacd36d630da" />
